@@ -1,5 +1,7 @@
 # Evidence-based lineage of financial facts in SEC filings, 2020–2025
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25554990.svg)](https://doi.org/10.5281/zenodo.25554990)
+
 Dataset and code for the manuscript *Evidence-Based Lineage of Financial Facts in SEC Filings: Restatement Linking, Change Classification and Point-in-Time Reconstruction, 2020–2025*, by Mansurbek Qazaqov ([ORCID 0009-0009-5396-9951](https://orcid.org/0009-0009-5396-9951)) and Makhmudjan Dushamov ([ORCID 0009-0003-9417-9370](https://orcid.org/0009-0003-9417-9370)), Al-Khwarizmi University, Urgench, Khorezm, Uzbekistan.
 
 When a company corrects a number it has already reported, most databases keep one value and lose the other. This dataset links each restated value to the filing that first reported it, records the evidence for the link, and classifies the reason for the change.
@@ -72,4 +74,4 @@ AI tools (Claude, Anthropic) were used as assistants under the authors' directio
 
 ## Licence and citation
 
-Code is released under the MIT licence (`LICENSE`). Data and documentation are released under CC BY 4.0 (`LICENSE-DATA`). The underlying filings are public documents from SEC EDGAR. See `CITATION.cff` for how to cite.
+Code is released under the MIT licence (`LICENSE`). Data and documentation are released under CC BY 4.0 (`LICENSE-DATA`). The underlying filings are public documents from SEC EDGAR. To cite version 1.0.0, use https://doi.org/10.5281/zenodo.25554990. See `CITATION.cff` for the full reference.
