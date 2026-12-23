@@ -1,0 +1,44 @@
+arith 119320 (np.float64(0.9341), array([0.907 , 0.9527]))
+arith nonzero(changed A + all C) 87250 (np.float64(0.9099), array([0.8745, 0.9345]))
+arith changed both 84631 (np.float64(0.938), array([0.9196, 0.9529]))
+link all 115758 (np.float64(0.8191), array([0.7938, 0.8393]))
+link ch 65261 (np.float64(0.7934), array([0.7665, 0.8172])) {'LINKED': 51777, 'NO_EARLIER_REPORT': 9709, 'EARLIER_VALUE_DIFFERS': 3775}
+link ch | earlier report exists 55552 (np.float64(0.932), array([0.9177, 0.9449]))
+['event_id', 'cik', 'event_date', 'event_accn', 'link_type', 'accn', 'form', 'filingDate', 'reportDate', 'isXBRL', 'days_after_event', 'status', 'instance', 'n_facts', 'n_restatement_groups']
+events with >=1 linked filing 1784 with instance OK 1775
+axis 1624 (np.float64(0.8755), array([0.8573, 0.8928]))
+A 1480 (np.float64(0.7978), array([0.7763, 0.8183]))
+changed A/B 1536 (np.float64(0.828), array([0.8073, 0.8474]))
+changed A/B covered 1531 (np.float64(0.8253), array([0.8047, 0.8455]))
+changed A covered 1473 (np.float64(0.7941), array([0.7714, 0.8141]))
+      one  axis    A  changed A/B  changed A/B covered  changed A covered
+y                                                                        
+2020  108    67   60           63                   63                 60
+2021  840   790  714          733                  730                709
+2022  288   256  236          244                  242                234
+2023  240   200  180          192                  192                180
+2024  240   202  192          197                  197                192
+2025  139   109   98          107                  107                 98
+has amendment 1412
+y
+2020    0.666667
+2021    0.780952
+2022    0.864583
+2023    0.687500
+2024    0.720833
+2025    0.697842
+Name: amend, dtype: float64
+multi-event ciks 388
+spac sic 501 sic or name 572 {'2020': 0, '2021': 420, '2022': 100, '2023': 22, '2024': 23, '2025': 7}
+B 38557 147 (np.float64(0.29), array([0.2341, 0.3498]))
+new_accn parsed 17666
+within parsed 17666 (np.float64(0.5676), array([0.4945, 0.6368]))
+within parsed, axis in the SAME filing nondim (np.float64(0.489), array([0.4223, 0.5485]))
+excluding C3 signatures 16421 (np.float64(0.5222), array([0.4604, 0.5776]))
+amend+covered 7273 (np.float64(0.5804), array([0.4945, 0.6509])) 103
+next-orig+covered 8434 (np.float64(0.4644), array([0.3709, 0.5421])) 135
+not covered 714 (np.float64(0.612), array([0.4559, 0.7246]))
+           size      mean
+inlinked                 
+False     20891  0.055239
+True      17666  0.567587

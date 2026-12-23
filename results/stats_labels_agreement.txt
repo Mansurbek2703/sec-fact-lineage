@@ -1,0 +1,49 @@
+pool
+A_RestatementAxis      44
+B_companyfacts_diff    21
+Name: count, dtype: int64 26 57 {'': 17, '2023': 12, '2021': 12, '2022': 10, '2024': 8, '2025': 5, '2020': 1}
+majority 32 0.492 (np.float64(0.375), np.float64(0.611)) k 0.0 [0. 0.] F1 0.073
+R0 41 0.631 (np.float64(0.509), np.float64(0.738)) k 0.528 [0.37 0.67] F1 0.623
+model 60 0.923 (np.float64(0.832), np.float64(0.967)) k 0.897 [0.8  0.98] F1 0.888
+A 62 0.954 (np.float64(0.873), np.float64(0.984)) k 0.936 [0.85 1.  ] F1 0.929
+B 63 0.969 (np.float64(0.895), np.float64(0.992)) k 0.957 [0.89 1.  ] F1 0.929
+PoolA n 44 tag-only 23 R0 26 model 40 maj 29 B n 21 R0 15 model 20
+final_primary  C0  C3  C5  C6  C7  C8
+row_0                                
+C5              0   0   1   5   1   0
+C6              5   3   0  21   2   1
+C7              1   0   0   3   1   0
+mcnemar 1 20 2.09808349609375e-05
+non C6 33 model 32 R0 23
+{'': 33, 'C6a': 31, 'C6b': 1} {'': 33, 'no': 30, 'yes': 2} {'A=B': 59, 'adjudicated:B_kept': 3, 'adjudicated:A_kept': 2, 'A=B (primary); subfield differs, A kept': 1}
+223 gold_primary  C0  C3  C4  C5   C6  C7  C8  X
+t                                           
+C5             1   3   0   7   27   3   0  0
+C6            18  18   1   1  100  10   5  5
+C7             1   3   0   1   13   4   0  2
+non-error tag -> C6 40 61 (np.float64(0.53), np.float64(0.763))
+stratum hi                    n    k
+auto_confidence          
+HIGH              27   26
+MEDIUM           111   93
+REVIEW           197  100
+A_RestatementAxis 223 pop 210008.0 weighted agree 0.90046964789921
+{'C0': 0.392, 'C3': 0.005, 'C4': 0.0, 'C5': 0.002, 'C6': 0.576, 'C7': 0.001, 'C8': 0.011, 'X': 0.012}
+B_companyfacts_diff 112 pop 35835.0 weighted agree 0.5352879489547553
+{'C1': 0.013, 'C2': 0.22, 'C3': 0.255, 'C4': 0.15, 'C5': 0.062, 'C6': 0.162, 'C7': 0.0, 'C8': 0.106, 'X': 0.031}
+auto_confidence   HIGH  MEDIUM  REVIEW     All
+auto_primary                                  
+C0               71517       0       0   71517
+C3                   0     143     126     269
+C4                   0      14    1027    1041
+C5                   0      76    3169    3245
+C6               15667   88508   27972  132147
+C7                   0       0    1189    1189
+C8                   0       0     637     637
+All              87184   88741   34120  210045
+changed
+True     138528
+False     71517
+Name: count, dtype: int64
+poolB_concept_migrations.csv 7891 145
+poolB_period_shifts.csv 568 44

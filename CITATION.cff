@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Evidence-based lineage of financial facts in SEC filings, 2020–2025: dataset and code"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-23
+authors:
+  - family-names: Qazaqov
+    given-names: Mansurbek
+    orcid: "https://orcid.org/0009-0009-5396-9951"
+    affiliation: "Al-Khwarizmi University, Urgench, Khorezm, Uzbekistan"
+  - family-names: Dushamov
+    given-names: Makhmudjan
+    orcid: "https://orcid.org/0009-0003-9417-9370"
+    affiliation: "Al-Khwarizmi University, Urgench, Khorezm, Uzbekistan"
+license: CC-BY-4.0
+repository-code: "https://github.com/Mansurbek2703/sec-fact-lineage"
+keywords: [financial restatements, XBRL, data lineage, point-in-time data, look-ahead bias, non-reliance, SEC filings]

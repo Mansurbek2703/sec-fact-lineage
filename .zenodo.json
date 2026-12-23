@@ -1,0 +1,30 @@
+{
+  "title": "Evidence-based lineage of financial facts in SEC filings, 2020–2025: dataset and code",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "description": "<p>Dataset and code that link restated financial facts in SEC filings to the filing that first reported them. It covers 1,855 Item 4.02 non-reliance events (2020–2025), 210,045 distinct restatement facts from XBRL instances and 94,817 lineage edges, of which 51,777 change the value. It also contains rule labels, machine-generated silver labels, a 65-item human reference sample and point-in-time lookup results. Data are under CC BY 4.0 and code under the MIT licence.</p>",
+  "keywords": [
+    "financial restatements",
+    "XBRL",
+    "data lineage",
+    "point-in-time data",
+    "look-ahead bias",
+    "non-reliance",
+    "SEC filings"
+  ],
+  "creators": [
+    {
+      "name": "Qazaqov, Mansurbek",
+      "affiliation": "Al-Khwarizmi University, Urgench, Khorezm, Uzbekistan",
+      "orcid": "0009-0009-5396-9951"
+    },
+    {
+      "name": "Dushamov, Makhmudjan",
+      "affiliation": "Al-Khwarizmi University, Urgench, Khorezm, Uzbekistan",
+      "orcid": "0009-0003-9417-9370"
+    }
+  ]
+}

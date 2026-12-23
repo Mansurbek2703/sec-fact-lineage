@@ -1,0 +1,12 @@
+__pycache__/
+.sec_cache/
+# produced by code/unpack_data.py; the .csv.gz archives are tracked
+data/lineage_edges.csv
+data/restatement_facts_dedup.csv
+data/restatement_records_all.csv
+data/poolB_axis_coverage.csv
+data/point_in_time_results.csv
+taxonomy/data/event_8k_text.csv
+taxonomy/data/poolA_prelabel.csv
+taxonomy/data/poolB_value_changes.csv
+taxonomy/data/poolB_value_changes_prelabel.csv

@@ -1,0 +1,48 @@
+n 51777 prior0 202 rel q {0.1: 0.004380496283218723, 0.25: 0.021506316428731194, 0.5: 0.10476190476190461, 0.75: 0.5, 0.9: 2.0} <0.1% 0.03517005620256098 <1% 0.16296811325492014 <5% 0.3706085713733897 sign flip 0.06064468779573942
+NetIncomeLoss 3302 2916 616 med rel 0.205 IQR 0.060-0.948 co-med 0.380 sign 0.082 down 0.683
+OperatingIncomeLoss 2099 1675 318 med rel 0.112 IQR 0.037-0.359 co-med 0.135 sign 0.052 down 0.673
+StockholdersEquity 2845 2541 772 med rel 0.196 IQR 0.027-3.212 co-med 0.519 sign 0.318 down 0.817
+RetainedEarningsAccumulatedDeficit 2846 2775 851 med rel 0.150 IQR 0.024-5.321 co-med 0.448 sign 0.112 down 0.786
+Liabilities 1997 1633 507 med rel 0.050 IQR 0.009-0.298 co-med 0.092 sign 0.000 down 0.269
+Assets 1739 1240 336 med rel 0.012 IQR 0.003-0.043 co-med 0.016 sign 0.000 down 0.603
+NetCashProvidedByUsedInOperatingActivities 1547 656 193 med rel 0.095 IQR 0.020-0.408 co-med 0.114 sign 0.059 down 0.509
+EarningsPerShareBasic 1943 1679 315 med rel 0.178 IQR 0.066-0.583 co-med 0.211 sign 0.074 down 0.684
+EarningsPerShareDiluted 1837 1588 299 med rel 0.167 IQR 0.063-0.515 co-med 0.202 sign 0.069 down 0.695
+IncomeTaxExpenseBenefit 1474 980 180 med rel 0.190 IQR 0.050-0.722 co-med 0.252 sign 0.102 down 0.616
+AdditionalPaidInCapital 1320 1035 390 med rel 0.303 IQR 0.029-1.000 co-med 0.555 sign 0.020 down 0.569
+all company median of median 0.42764912059004623
+concentration: top10 companies share 0.08870734109739846 count    1037.000000
+mean       49.929605
+std        79.969166
+min         1.000000
+25%         7.000000
+50%        15.000000
+75%        55.000000
+max       516.000000
+Name: count, dtype: float64
+edges in linked (51777, 25)
+disowned candidate 50964 1029 {'AMENDMENT': 28682, 'NEXT_ORIGINAL': 22282} count    50964.000000
+mean        48.129680
+std         65.711761
+min         -3.000000
+10%          0.000000
+25%          5.000000
+50%         19.000000
+75%         61.000000
+90%        152.000000
+max        379.000000
+Name: gap, dtype: float64
+AMENDMENT 28682 791 {0.25: 4.0, 0.5: 15.0, 0.75: 47.0, 0.9: 89.0} gap>0 24806 0.8648629802663691 >=30 0.3679659716895614 >=90 0.09988843176905376
+NEXT_ORIGINAL 22282 441 {0.25: 6.0, 0.5: 24.0, 0.75: 104.0, 0.9: 193.0} gap>0 19297 0.8660353648685037 >=30 0.45642222421685663 >=90 0.27309038685934833
+event-level first correction gap 1256 {0.25: 0.0, 0.5: 5.0, 0.75: 19.0, 0.9: 58.0} 0.6926751592356688 0.1839171974522293 0.05573248407643312
+      size  median  <lambda_0>
+y                             
+2020    53     5.0       33.00
+2021   552     3.0       13.00
+2022   204     6.0       18.00
+2023   174     8.0       25.00
+2024   180     8.0       34.75
+2025    93     5.0       20.00
+validation
+CONFIRMED    100
+Name: count, dtype: int64 100 51

@@ -1,0 +1,19 @@
+instance_status
+OK                 2570
+ERROR:HTTPError       5
+Name: count, dtype: int64
+instance_status
+OK                 38494
+ERROR:HTTPError       63
+Name: count, dtype: int64
+all 10198/38494 = 26.5% [21.8,31.4] cos 147 | any 10873/38494 = 28.2% [23.4,33.2] cos 147
+excl representation 10095/33712 = 29.9% [24.4,35.1] cos 147 | any 10764/33712 = 31.9% [26.4,37.5] cos 147
+in window 8615/17636 = 48.8% [42.2,54.6] cos 142 | any 9176/17636 = 52.0% [45.1,58.0] cos 142
+outside 1583/20858 = 7.6% [3.6,12.2] cos 138 | any 1697/20858 = 8.1% [4.1,12.6] cos 138
+in win, amend 4555/8011 = 56.9% [48.2,63.8] cos 108 | any 4828/8011 = 60.3% [52.8,66.7] cos 108
+in win, orig 4060/9625 = 42.2% [32.4,50.5] cos 137 | any 4348/9625 = 45.2% [34.2,54.2] cos 137
+in win excl rep 8552/16392 = 52.2% [45.9,57.4] cos 142 | any 9108/16392 = 55.6% [49.6,60.8] cos 142
+in win amend excl rep 4523/7689 = 58.8% [50.7,65.8] cos 108 | any 4794/7689 = 62.3% [55.1,68.4] cos 108
+in win orig excl rep 4029/8703 = 46.3% [37.4,54.4] cos 137 | any 4314/8703 = 49.6% [38.8,57.6] cos 137
+outside excl rep 1543/17320 = 8.9% [4.4,14.3] cos 135 | any 1656/17320 = 9.6% [4.9,15.1] cos 135
+rep only 103/4782 = 2.2% [0.9,3.6] cos 135 | any 109/4782 = 2.3% [1.0,3.7] cos 135
